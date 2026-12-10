@@ -53,5 +53,45 @@
         .checkbox-group input {
             width: auto;
         }
-        button {
+        <h2>Registro de Visitantes</h2>
+          <form action="/guardar" method="POST">
+            
+            <!-- Campo 1: Nickname_usuario (Texto) -->
+            <div class="form-group">
+                <label for="Nickname_usuario">Nombre Completo:</label>
+                <input type="text" id="Nickname_usuario" name=" nombre_completo" required placeholder="Ej. sarahmm_">
+            </div>
+            <!-- Campo 2: nombre_usuario (Texto) -->
+           <div class="form-group">
+                <label for="nombre_usuario">Correo Electrónico:</label>
+                    <input type="email" id="nombre_usuario" name="correo_electronico" required placeholder="Ej.Sarah Marely Esparza Braud">
+          <!-- Campo 3: Correo electronico (Texto) -->
+                <label for=" Correo electronico">Edad:</label>
+                <input type="text" id=" Correo electronico" name="edad" required placeholder="Ej.sarahbrauud90"gmail.com">
+            </div>
+      
+            <!-- Campo 4: Edad (Número con rango) -->
+            <div class="form-group">
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="10" max="99" required placeholder="17">
+            </div>
+                    <!-- Campo 5: nivel_acceso_usuario (Text) -->
+            <div class="form-group checkbox-group">
+                <input type="text" id="nivel_acceso_usuario" name="acepta_reglamento" value="si" required>
+                <label for="nivel_acceso_usuario" style="font-weight: normal;">Acepto el reglamento interno del laboratorio</label>
+            </div>
+
+            <button type="submit">Registrar en Supabase</button>
+        </form>
+
+
+
+
+
+
+
+
+        
+
+
 
