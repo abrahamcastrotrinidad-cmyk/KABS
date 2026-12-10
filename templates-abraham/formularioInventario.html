@@ -53,5 +53,36 @@
         .checkbox-group input {
             width: auto;
         }
-        button {
-          
+
+
+
+        
+
+    <div class=" container">
+        <h2>Registro de Inventario</h2>
+
+
+        <form action=" /guardar" method="POST">
+
+            <!-- Campo 1: producto_inventario (Text) -->
+            <div class="form-group">
+                <label for="producto_inventario">Nombre de Producto:</label>
+                <input type="text" id="producto_inventario" name="nombre_completo" required placeholder="Ej. Rubor">
+            </div>
+
+            <!-- Campo 2: codigo_inventario (texto) -->
+            <div class="form-group">
+                <label for="codigo_inventario"> Precio de producto:</label>
+                <input type="number" id="codigo_inventario" name="correo_electronico" required placeholder="fjlk">
+            </div>
+
+            <!-- Campo 3: precio_inventario (numero) -->
+            <div class="form-group">
+                <label for="precio_inventario">Codigo:</label>
+                <input type="number" id="precio_inventario" name="edad" min="1" max="500" requiered placeholder="45">
+            </div>
+
+            <!-- Campo 4: unidades_existentes (numero)
+            <div class="form-group">
+                <label for="unidades_existentes">
+        
